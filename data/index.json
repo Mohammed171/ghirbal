@@ -1,0 +1,893 @@
+{
+ "generatedAt": "2026-12-17T10:54:56.658984Z",
+ "total": 443,
+ "months": [
+  {
+   "month": "2026-12",
+   "count": 291
+  },
+  {
+   "month": "2026-11",
+   "count": 111
+  },
+  {
+   "month": "2026-10",
+   "count": 29
+  },
+  {
+   "month": "2026-09",
+   "count": 8
+  },
+  {
+   "month": "2026-08",
+   "count": 4
+  }
+ ],
+ "topics": [
+  {
+   "id": "climate",
+   "ar": "المناخ",
+   "en": "Climate",
+   "count": 188
+  },
+  {
+   "id": "water",
+   "ar": "المياه",
+   "en": "Water",
+   "count": 85
+  },
+  {
+   "id": "agriculture",
+   "ar": "الزراعة والزراعة البيئية",
+   "en": "Agriculture & agroecology",
+   "count": 123
+  },
+  {
+   "id": "pollution",
+   "ar": "التلوث",
+   "en": "Pollution",
+   "count": 28
+  },
+  {
+   "id": "biodiversity",
+   "ar": "التنوع البيولوجي",
+   "en": "Biodiversity",
+   "count": 56
+  },
+  {
+   "id": "energy",
+   "ar": "الطاقة",
+   "en": "Energy",
+   "count": 73
+  },
+  {
+   "id": "policy",
+   "ar": "السياسات والقوانين",
+   "en": "Policy & law",
+   "count": 95
+  }
+ ],
+ "countries": [
+  {
+   "code": "EG",
+   "ar": "مصر",
+   "en": "Egypt",
+   "count": 175
+  },
+  {
+   "code": "NG",
+   "ar": "نيجيريا",
+   "en": "Nigeria",
+   "count": 17
+  },
+  {
+   "code": "ET",
+   "ar": "إثيوبيا",
+   "en": "Ethiopia",
+   "count": 12
+  },
+  {
+   "code": "UG",
+   "ar": "أوغندا",
+   "en": "Uganda",
+   "count": 9
+  },
+  {
+   "code": "ZA",
+   "ar": "جنوب أفريقيا",
+   "en": "South Africa",
+   "count": 7
+  },
+  {
+   "code": "TZ",
+   "ar": "تنزانيا",
+   "en": "Tanzania",
+   "count": 6
+  },
+  {
+   "code": "LR",
+   "ar": "ليبيريا",
+   "en": "Liberia",
+   "count": 5
+  },
+  {
+   "code": "SD",
+   "ar": "السودان",
+   "en": "Sudan",
+   "count": 5
+  },
+  {
+   "code": "KE",
+   "ar": "كينيا",
+   "en": "Kenya",
+   "count": 4
+  },
+  {
+   "code": "RW",
+   "ar": "رواندا",
+   "en": "Rwanda",
+   "count": 3
+  },
+  {
+   "code": "GH",
+   "ar": "غانا",
+   "en": "Ghana",
+   "count": 3
+  },
+  {
+   "code": "MZ",
+   "ar": "موزمبيق",
+   "en": "Mozambique",
+   "count": 3
+  },
+  {
+   "code": "ZW",
+   "ar": "زيمبابوي",
+   "en": "Zimbabwe",
+   "count": 2
+  },
+  {
+   "code": "BI",
+   "ar": "بوروندي",
+   "en": "Burundi",
+   "count": 2
+  },
+  {
+   "code": "CI",
+   "ar": "ساحل العاج",
+   "en": "Ivory Coast",
+   "count": 2
+  },
+  {
+   "code": "MA",
+   "ar": "المغرب",
+   "en": "Morocco",
+   "count": 2
+  },
+  {
+   "code": "ML",
+   "ar": "مالي",
+   "en": "Mali",
+   "count": 2
+  },
+  {
+   "code": "BJ",
+   "ar": "بنين",
+   "en": "Benin",
+   "count": 1
+  },
+  {
+   "code": "CD",
+   "ar": "الكونغو الديمقراطية",
+   "en": "Democratic Republic Of The Congo",
+   "count": 1
+  },
+  {
+   "code": "SL",
+   "ar": "سيراليون",
+   "en": "Sierra Leone",
+   "count": 1
+  },
+  {
+   "code": "CV",
+   "ar": "الرأس الأخضر",
+   "en": "Cape Verde",
+   "count": 1
+  },
+  {
+   "code": "SS",
+   "ar": "جنوب السودان",
+   "en": "South Sudan",
+   "count": 1
+  },
+  {
+   "code": "MR",
+   "ar": "موريتانيا",
+   "en": "Mauritania",
+   "count": 1
+  },
+  {
+   "code": "DZ",
+   "ar": "الجزائر",
+   "en": "Algeria",
+   "count": 1
+  }
+ ],
+ "regions": [
+  {
+   "id": "north-africa",
+   "ar": "شمال أفريقيا",
+   "en": "North Africa"
+  },
+  {
+   "id": "west-africa",
+   "ar": "غرب أفريقيا",
+   "en": "West Africa"
+  },
+  {
+   "id": "east-africa",
+   "ar": "شرق أفريقيا",
+   "en": "East Africa"
+  },
+  {
+   "id": "horn",
+   "ar": "القرن الأفريقي",
+   "en": "Horn Of Africa"
+  },
+  {
+   "id": "sahel",
+   "ar": "الساحل الأفريقي",
+   "en": "Sahel"
+  },
+  {
+   "id": "southern-africa",
+   "ar": "الجنوب الأفريقي",
+   "en": "Southern Africa"
+  },
+  {
+   "id": "central-africa",
+   "ar": "وسط أفريقيا",
+   "en": "Central Africa"
+  },
+  {
+   "id": "mena",
+   "ar": "الشرق الأوسط وشمال أفريقيا",
+   "en": "Middle East And North Africa"
+  },
+  {
+   "id": "africa",
+   "ar": "أفريقيا",
+   "en": "Africa"
+  }
+ ],
+ "sources": [
+  {
+   "id": "egypt-independent",
+   "name": "Egypt Independent",
+   "url": "https://egyptindependent.com/feed/",
+   "lang": "en",
+   "country": "EG",
+   "desk": false,
+   "status": "ok",
+   "seen": 10,
+   "kept": 0,
+   "error": "",
+   "ms": 87
+  },
+  {
+   "id": "mada-masr-ar",
+   "name": "مدى مصر",
+   "url": "https://www.madamasr.com/ar/feed/",
+   "lang": "ar",
+   "country": "EG",
+   "desk": false,
+   "status": "ok",
+   "seen": 10,
+   "kept": 1,
+   "error": "",
+   "ms": 242
+  },
+  {
+   "id": "mada-masr-en",
+   "name": "Mada Masr",
+   "url": "https://www.madamasr.com/en/feed/",
+   "lang": "en",
+   "country": "EG",
+   "desk": false,
+   "status": "ok",
+   "seen": 10,
+   "kept": 1,
+   "error": "",
+   "ms": 242
+  },
+  {
+   "id": "daily-news-egypt",
+   "name": "Daily News Egypt",
+   "url": "https://dailynewsegypt.com/feed/",
+   "lang": "en",
+   "country": "EG",
+   "desk": false,
+   "status": "ok",
+   "seen": 10,
+   "kept": 0,
+   "error": "",
+   "ms": 824
+  },
+  {
+   "id": "egyptian-streets",
+   "name": "Egyptian Streets",
+   "url": "https://egyptianstreets.com/feed/",
+   "lang": "en",
+   "country": "EG",
+   "desk": false,
+   "status": "ok",
+   "seen": 9,
+   "kept": 1,
+   "error": "",
+   "ms": 81
+  },
+  {
+   "id": "al-monitor",
+   "name": "Al-Monitor",
+   "url": "https://www.al-monitor.com/rss",
+   "lang": "en",
+   "country": "EG",
+   "desk": false,
+   "status": "ok",
+   "seen": 20,
+   "kept": 0,
+   "error": "",
+   "ms": 16
+  },
+  {
+   "id": "allafrica-latest",
+   "name": "AllAfrica",
+   "url": "https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf",
+   "lang": "en",
+   "country": "",
+   "desk": false,
+   "status": "ok",
+   "seen": 33,
+   "kept": 1,
+   "error": "",
+   "ms": 202
+  },
+  {
+   "id": "allafrica-environment",
+   "name": "AllAfrica · Environment",
+   "url": "https://allafrica.com/tools/headlines/rdf/environment/headlines.rdf",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 31,
+   "kept": 25,
+   "error": "",
+   "ms": 196
+  },
+  {
+   "id": "conversation-africa",
+   "name": "The Conversation Africa",
+   "url": "https://theconversation.com/africa/articles.atom",
+   "lang": "en",
+   "country": "",
+   "desk": false,
+   "status": "ok",
+   "seen": 50,
+   "kept": 6,
+   "error": "",
+   "ms": 78
+  },
+  {
+   "id": "premium-times",
+   "name": "Premium Times",
+   "url": "https://www.premiumtimesng.com/feed",
+   "lang": "en",
+   "country": "NG",
+   "desk": false,
+   "status": "ok",
+   "seen": 15,
+   "kept": 0,
+   "error": "",
+   "ms": 923
+  },
+  {
+   "id": "punch",
+   "name": "The Punch",
+   "url": "https://punchng.com/feed/",
+   "lang": "en",
+   "country": "NG",
+   "desk": false,
+   "status": "ok",
+   "seen": 30,
+   "kept": 0,
+   "error": "",
+   "ms": 529
+  },
+  {
+   "id": "vanguard",
+   "name": "Vanguard",
+   "url": "https://www.vanguardngr.com/feed/",
+   "lang": "en",
+   "country": "NG",
+   "desk": false,
+   "status": "ok",
+   "seen": 20,
+   "kept": 1,
+   "error": "",
+   "ms": 58
+  },
+  {
+   "id": "environews-nigeria",
+   "name": "EnviroNews Nigeria",
+   "url": "https://environewsnigeria.com/feed/",
+   "lang": "en",
+   "country": "NG",
+   "desk": true,
+   "status": "ok",
+   "seen": 10,
+   "kept": 8,
+   "error": "",
+   "ms": 4473
+  },
+  {
+   "id": "daily-trust",
+   "name": "Daily Trust",
+   "url": "https://dailytrust.com/feed/",
+   "lang": "en",
+   "country": "NG",
+   "desk": false,
+   "status": "ok",
+   "seen": 14,
+   "kept": 0,
+   "error": "",
+   "ms": 59
+  },
+  {
+   "id": "businessday-ng",
+   "name": "BusinessDay",
+   "url": "https://businessday.ng/feed/",
+   "lang": "en",
+   "country": "NG",
+   "desk": false,
+   "status": "ok",
+   "seen": 5,
+   "kept": 0,
+   "error": "",
+   "ms": 46
+  },
+  {
+   "id": "myjoyonline",
+   "name": "MyJoyOnline",
+   "url": "https://www.myjoyonline.com/feed/",
+   "lang": "en",
+   "country": "GH",
+   "desk": false,
+   "status": "ok",
+   "seen": 50,
+   "kept": 1,
+   "error": "",
+   "ms": 427
+  },
+  {
+   "id": "esi-africa",
+   "name": "ESI Africa",
+   "url": "https://www.esi-africa.com/feed/",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 30,
+   "kept": 25,
+   "error": "",
+   "ms": 58
+  },
+  {
+   "id": "african-arguments",
+   "name": "African Arguments",
+   "url": "https://africanarguments.org/feed/",
+   "lang": "en",
+   "country": "",
+   "desk": false,
+   "status": "ok",
+   "seen": 10,
+   "kept": 1,
+   "error": "",
+   "ms": 248
+  },
+  {
+   "id": "african-business",
+   "name": "African Business",
+   "url": "https://african.business/feed",
+   "lang": "en",
+   "country": "",
+   "desk": false,
+   "status": "ok",
+   "seen": 25,
+   "kept": 0,
+   "error": "",
+   "ms": 68
+  },
+  {
+   "id": "hespress-en",
+   "name": "Hespress English",
+   "url": "https://en.hespress.com/feed",
+   "lang": "en",
+   "country": "MA",
+   "desk": false,
+   "status": "ok",
+   "seen": 10,
+   "kept": 2,
+   "error": "",
+   "ms": 44
+  },
+  {
+   "id": "radio-dabanga",
+   "name": "Radio Dabanga",
+   "url": "https://www.dabangasudan.org/en/feed",
+   "lang": "en",
+   "country": "SD",
+   "desk": false,
+   "status": "ok",
+   "seen": 12,
+   "kept": 2,
+   "error": "",
+   "ms": 996
+  },
+  {
+   "id": "actualite-cd",
+   "name": "Actualite.cd",
+   "url": "https://actualite.cd/feed",
+   "lang": "fr",
+   "country": "CD",
+   "desk": false,
+   "status": "ok",
+   "seen": 10,
+   "kept": 0,
+   "error": "",
+   "ms": 205
+  },
+  {
+   "id": "nile-post",
+   "name": "Nile Post",
+   "url": "https://nilepost.co.ug/feed/",
+   "lang": "en",
+   "country": "UG",
+   "desk": false,
+   "status": "ok",
+   "seen": 300,
+   "kept": 5,
+   "error": "",
+   "ms": 525
+  },
+  {
+   "id": "lusaka-times",
+   "name": "Lusaka Times",
+   "url": "https://www.lusakatimes.com/feed/",
+   "lang": "en",
+   "country": "ZM",
+   "desk": false,
+   "status": "ok",
+   "seen": 10,
+   "kept": 0,
+   "error": "",
+   "ms": 557
+  },
+  {
+   "id": "nyasa-times",
+   "name": "Nyasa Times",
+   "url": "https://www.nyasatimes.com/feed/",
+   "lang": "en",
+   "country": "MW",
+   "desk": false,
+   "status": "ok",
+   "seen": 10,
+   "kept": 0,
+   "error": "",
+   "ms": 322
+  },
+  {
+   "id": "africa-is-a-country",
+   "name": "Africa Is a Country",
+   "url": "https://africasacountry.com/feed",
+   "lang": "en",
+   "country": "",
+   "desk": false,
+   "status": "ok",
+   "seen": 20,
+   "kept": 0,
+   "error": "",
+   "ms": 828
+  },
+  {
+   "id": "carbon-brief",
+   "name": "Carbon Brief",
+   "url": "https://www.carbonbrief.org/feed/",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 12,
+   "kept": 12,
+   "error": "",
+   "ms": 119
+  },
+  {
+   "id": "inside-climate-news",
+   "name": "Inside Climate News",
+   "url": "https://insideclimatenews.org/feed/",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 10,
+   "kept": 8,
+   "error": "",
+   "ms": 68
+  },
+  {
+   "id": "mongabay",
+   "name": "Mongabay",
+   "url": "https://news.mongabay.com/feed/",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 32,
+   "kept": 24,
+   "error": "",
+   "ms": 81
+  },
+  {
+   "id": "dialogue-earth",
+   "name": "Dialogue Earth",
+   "url": "https://dialogue.earth/en/feed/",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 10,
+   "kept": 8,
+   "error": "",
+   "ms": 53
+  },
+  {
+   "id": "grist",
+   "name": "Grist",
+   "url": "https://grist.org/feed/",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 20,
+   "kept": 15,
+   "error": "",
+   "ms": 87
+  },
+  {
+   "id": "guardian-environment",
+   "name": "The Guardian · Environment",
+   "url": "https://www.theguardian.com/environment/rss",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 34,
+   "kept": 25,
+   "error": "",
+   "ms": 84
+  },
+  {
+   "id": "bbc-science-environment",
+   "name": "BBC · Science & Environment",
+   "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 42,
+   "kept": 12,
+   "error": "",
+   "ms": 97
+  },
+  {
+   "id": "un-news-climate",
+   "name": "UN News · Climate",
+   "url": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 30,
+   "kept": 28,
+   "error": "",
+   "ms": 59
+  },
+  {
+   "id": "ipcc",
+   "name": "IPCC",
+   "url": "https://www.ipcc.ch/feed/",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 10,
+   "kept": 10,
+   "error": "",
+   "ms": 1953
+  },
+  {
+   "id": "copernicus-climate",
+   "name": "Copernicus Climate Change Service",
+   "url": "https://climate.copernicus.eu/rss.xml",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 10,
+   "kept": 2,
+   "error": "",
+   "ms": 1132
+  },
+  {
+   "id": "via-campesina",
+   "name": "La Via Campesina",
+   "url": "https://viacampesina.org/en/feed/",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 12,
+   "kept": 6,
+   "error": "",
+   "ms": 469
+  },
+  {
+   "id": "afsa",
+   "name": "Alliance for Food Sovereignty in Africa",
+   "url": "https://afsafrica.org/feed/",
+   "lang": "en",
+   "country": "",
+   "desk": true,
+   "status": "ok",
+   "seen": 10,
+   "kept": 8,
+   "error": "",
+   "ms": 1520
+  },
+  {
+   "id": "aljazeera-ar",
+   "name": "الجزيرة نت",
+   "url": "https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9",
+   "lang": "ar",
+   "country": "",
+   "desk": false,
+   "status": "ok",
+   "seen": 25,
+   "kept": 1,
+   "error": "",
+   "ms": 90
+  },
+  {
+   "id": "bbc-arabic",
+   "name": "BBC عربي",
+   "url": "https://feeds.bbci.co.uk/arabic/rss.xml",
+   "lang": "ar",
+   "country": "",
+   "desk": false,
+   "status": "ok",
+   "seen": 25,
+   "kept": 0,
+   "error": "",
+   "ms": 58
+  },
+  {
+   "id": "gnews-ar-egypt-environment",
+   "name": "أخبار جوجل · البيئة في مصر",
+   "url": "https://news.google.com/rss/search?q=%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D8%A9%20%D9%85%D8%B5%D8%B1&hl=ar&gl=EG&ceid=EG:ar",
+   "lang": "ar",
+   "country": "EG",
+   "desk": false,
+   "status": "ok",
+   "seen": 100,
+   "kept": 33,
+   "error": "",
+   "ms": 85
+  },
+  {
+   "id": "gnews-ar-climate",
+   "name": "أخبار جوجل · المناخ",
+   "url": "https://news.google.com/rss/search?q=%D8%A7%D9%84%D8%AA%D8%BA%D9%8A%D8%B1%20%D8%A7%D9%84%D9%85%D9%86%D8%A7%D8%AE%D9%8A%20%D9%85%D8%B5%D8%B1&hl=ar&gl=EG&ceid=EG:ar",
+   "lang": "ar",
+   "country": "EG",
+   "desk": false,
+   "status": "ok",
+   "seen": 100,
+   "kept": 43,
+   "error": "",
+   "ms": 90
+  },
+  {
+   "id": "gnews-ar-water",
+   "name": "أخبار جوجل · المياه",
+   "url": "https://news.google.com/rss/search?q=%D8%A7%D9%84%D9%85%D9%8A%D8%A7%D9%87%20%D9%85%D8%B5%D8%B1&hl=ar&gl=EG&ceid=EG:ar",
+   "lang": "ar",
+   "country": "EG",
+   "desk": false,
+   "status": "ok",
+   "seen": 100,
+   "kept": 11,
+   "error": "",
+   "ms": 104
+  },
+  {
+   "id": "gnews-ar-agriculture",
+   "name": "أخبار جوجل · الزراعة",
+   "url": "https://news.google.com/rss/search?q=%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9%20%D9%85%D8%B5%D8%B1&hl=ar&gl=EG&ceid=EG:ar",
+   "lang": "ar",
+   "country": "EG",
+   "desk": false,
+   "status": "ok",
+   "seen": 101,
+   "kept": 70,
+   "error": "",
+   "ms": 125
+  },
+  {
+   "id": "gnews-ar-africa",
+   "name": "أخبار جوجل · البيئة في أفريقيا",
+   "url": "https://news.google.com/rss/search?q=%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D8%A9%20%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7&hl=ar&gl=EG&ceid=EG:ar",
+   "lang": "ar",
+   "country": "",
+   "desk": false,
+   "status": "ok",
+   "seen": 100,
+   "kept": 6,
+   "error": "",
+   "ms": 41
+  },
+  {
+   "id": "gnews-en-egypt",
+   "name": "Google News · Egypt environment",
+   "url": "https://news.google.com/rss/search?q=Egypt%20environment%20when:3d&hl=en-US&gl=US&ceid=US:en",
+   "lang": "en",
+   "country": "EG",
+   "desk": false,
+   "status": "ok",
+   "seen": 54,
+   "kept": 8,
+   "error": "",
+   "ms": 71
+  },
+  {
+   "id": "gnews-en-africa",
+   "name": "Google News · Africa climate",
+   "url": "https://news.google.com/rss/search?q=Africa%20climate%20when:3d&hl=en-US&gl=US&ceid=US:en",
+   "lang": "en",
+   "country": "",
+   "desk": false,
+   "status": "ok",
+   "seen": 50,
+   "kept": 28,
+   "error": "",
+   "ms": 70
+  },
+  {
+   "id": "gnews-en-ahram",
+   "name": "Google News · Ahram Online",
+   "url": "https://news.google.com/rss/search?q=site:english.ahram.org.eg%20environment&hl=en-US&gl=US&ceid=US:en",
+   "lang": "en",
+   "country": "EG",
+   "desk": false,
+   "status": "ok",
+   "seen": 100,
+   "kept": 5,
+   "error": "",
+   "ms": 45
+  }
+ ],
+ "collector": {
+  "sources": 48,
+  "newItems": 443
+ }
+}

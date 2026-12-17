@@ -1,0 +1,62 @@
+:root{
+  --paper:#f7f4ee; --ink:#1b1a17; --muted:#6b665d; --line:#e2dcd0;
+  --accent:#0f6b5c; --accent-soft:#e3efe9; --warn:#9a3412;
+  --badge:#efe9dd; --radius:10px;
+  --font: "Segoe UI", "Noto Naskh Arabic", "Noto Sans Arabic", Tahoma, system-ui, sans-serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html,body{margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font-family:var(--font);line-height:1.55;-webkit-text-size-adjust:100%}
+.wrap{max-width:960px;margin:0 auto;padding:0 18px}
+a{color:inherit}
+.top{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:14px;padding-bottom:12px}
+.brand{display:flex;align-items:center;gap:12px}
+.mark{width:34px;height:34px;color:var(--accent);flex:none}
+h1{font-size:1.45rem;margin:0;letter-spacing:.01em}
+.tag{margin:1px 0 0;color:var(--muted);font-size:.86rem}
+.top-actions{display:flex;align-items:center;gap:10px}
+.tabs{display:flex;background:var(--badge);border-radius:999px;padding:3px}
+.tabs button{border:0;background:transparent;padding:6px 14px;border-radius:999px;font:inherit;font-size:.9rem;cursor:pointer;color:var(--muted)}
+.tabs button.on{background:#fff;color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.07)}
+.ghost{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer;color:var(--muted)}
+.ghost:hover{color:var(--ink);border-color:#cfc7b8}
+.controls{margin:18px 0 6px;display:flex;flex-direction:column;gap:10px}
+#q{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;font:inherit}
+#q:focus{outline:2px solid var(--accent-soft);border-color:var(--accent)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;font:inherit;font-size:.85rem;cursor:pointer;color:var(--muted);display:inline-flex;gap:6px;align-items:center}
+.chip .n{font-size:.75rem;color:#a29a8b}
+.chip.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip.on .n{color:#cfe6df}
+select{padding:8px 10px;border:1px solid var(--line);border-radius:var(--radius);background:#fff;font:inherit;font-size:.9rem}
+.status{color:var(--muted);font-size:.88rem;margin:14px 0 4px}
+.day{margin:22px 0 4px;display:flex;align-items:baseline;gap:10px;border-bottom:1px solid var(--line);padding-bottom:6px}
+.day h2{font-size:1rem;margin:0;color:var(--ink)}
+.day span{color:var(--muted);font-size:.8rem}
+.item{padding:12px 0;border-bottom:1px solid var(--line);display:block}
+.item:last-child{border-bottom:0}
+.item h3{margin:0 0 5px;font-size:1.02rem;font-weight:600;line-height:1.45}
+.item h3 a{text-decoration:none}
+.item h3 a:hover{text-decoration:underline;text-decoration-color:var(--accent)}
+.item .sum{margin:0 0 7px;color:#4a463f;font-size:.9rem}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;font-size:.76rem;color:var(--muted)}
+.src{color:var(--accent);font-weight:600}
+.badge{background:var(--badge);border-radius:5px;padding:2px 7px}
+.badge.topic{background:var(--accent-soft);color:#0b4d42}
+.badge.gnews{background:#f1ede2;color:#7a6f57}
+.empty{color:var(--muted);padding:30px 0;text-align:center}
+.sources table{width:100%;border-collapse:collapse;font-size:.86rem}
+.sources th,.sources td{text-align:start;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.sources th{color:var(--muted);font-weight:600;font-size:.8rem}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;margin-inline-end:6px}
+.dot.ok{background:#2f9e6b}.dot.bad{background:#c2410c}
+.foot{margin:40px auto 30px;color:var(--muted);font-size:.8rem}
+.foot a{color:var(--accent)}
+html[dir=ltr] .mark{transform:scaleX(-1)}
+@media (max-width:620px){
+  h1{font-size:1.2rem}.tag{font-size:.78rem}
+  .top .wrap{flex-wrap:wrap}
+  .top-actions{width:100%;justify-content:space-between}
+}
