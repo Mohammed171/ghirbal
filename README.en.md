@@ -1,4 +1,4 @@
-# Rasd (رصد)
+# Ghirbal (غِرْبال)
 
 **Environment news from Egypt and Africa, collected from open sources and classified by topic, country and date.**
 
@@ -7,7 +7,7 @@ every three hours, keeps every story in an archive inside the repository, classi
 each one by topic and country, and serves a single page you can filter and search.
 No server, no database, no API keys.
 
-- App: <https://mohammed171.github.io/rasd/>
+- App: <https://mohammed171.github.io/ghirbal/>
 - Raw archive: [`data/`](data/) — one JSON file per month.
 
 ## How it works

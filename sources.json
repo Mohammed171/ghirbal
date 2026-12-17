@@ -1,5 +1,5 @@
 {
- "_comment": "Every source رصد reads. Add a line here and the next scheduled run picks it up. desk=true means the whole feed is about the environment, so every item is kept; desk=false means only items matching the topic vocabulary are kept.",
+ "_comment": "Every source غِرْبال reads. Add a line here and the next scheduled run picks it up. desk=true means the whole feed is about the environment, so every item is kept; desk=false means only items matching the topic vocabulary are kept.",
  "sources": [
   {
    "id": "egypt-independent",

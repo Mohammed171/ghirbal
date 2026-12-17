@@ -1,4 +1,4 @@
-name: جمع الأخبار
+name: غِرْبال — جمع الأخبار
 
 on:
   schedule:
@@ -31,7 +31,7 @@ jobs:
 
       - name: Commit the new items
         run: |
-          git config user.name "rasd-bot"
+          git config user.name "ghirbal-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data
           if git diff --cached --quiet; then

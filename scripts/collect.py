@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""رصد (Rasd) collector.
+"""غِرْبال (Ghirbal) collector.
 
 Fetches every feed listed in sources.json, keeps the environment stories,
 classifies each one by topic and country, and merges the result into the

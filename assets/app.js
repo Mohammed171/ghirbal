@@ -1,11 +1,11 @@
-/* رصد — reads data/index.json and the monthly shards it lists. No framework,
+/* غِرْبال — reads data/index.json and the monthly shards it lists. No framework,
    no build step, no server. */
 (function () {
   'use strict';
 
   var I18N = {
     ar: {
-      dir: 'rtl', lang: 'ar', title: 'رصد',
+      dir: 'rtl', lang: 'ar', title: 'غِرْبال',
       tagline: 'أخبار البيئة في مصر وأفريقيا، مجموعة ومصنّفة',
       feed: 'الأخبار', sources: 'المصادر',
       search: 'ابحث في العناوين والملخصات',
@@ -16,13 +16,13 @@
       empty: 'لا يوجد ما يطابق هذا الاختيار. جرّب توسيع الفترة أو مسح الفلاتر.',
       error: 'تعذّر تحميل البيانات. تحقّق من الاتصال ثم أعد التحميل.',
       viaGoogle: 'عبر أخبار جوجل',
-      foot: 'رصد مشروع مفتوح المصدر: يُجمع الأخبار كل ثلاث ساعات عبر GitHub Actions من خلاصات RSS العامة، ويصنّفها بالكلمة المفتاحية. الشيفرة على ',
+      foot: 'غِرْبال مشروع مفتوح المصدر: يُجمع الأخبار كل ثلاث ساعات عبر GitHub Actions من خلاصات RSS العامة، ويصنّفها بالكلمة المفتاحية. الشيفرة على ',
       sourceName: 'المصدر', state: 'الحالة', seen: 'قرأ', kept: 'حفظ', note: 'ملاحظة',
       okState: 'يعمل', badState: 'متوقف',
       noSummary: '', feed: 'الخلاصة'
     },
     en: {
-      dir: 'ltr', lang: 'en', title: 'Rasd',
+      dir: 'ltr', lang: 'en', title: 'Ghirbal',
       tagline: 'Environment news from Egypt and Africa, collected and classified',
       feed: 'News', sources: 'Sources',
       search: 'Search headlines and summaries',
@@ -33,7 +33,7 @@
       empty: 'Nothing matches this selection. Try a wider period or clear the filters.',
       error: 'Could not load the data. Check the connection and reload.',
       viaGoogle: 'via Google News',
-      foot: 'Rasd is open source: GitHub Actions collects the feeds every three hours and classifies them by keyword. Code on ',
+      foot: 'Ghirbal is open source: GitHub Actions collects the feeds every three hours and classifies them by keyword. Code on ',
       sourceName: 'Source', state: 'Status', seen: 'read', kept: 'kept', note: 'Note',
       okState: 'ok', badState: 'failing'
     }
@@ -242,7 +242,7 @@
     $('period').options[1].text = L.p30;
     $('period').options[2].text = L.pAll;
     $('langBtn').textContent = S.lang === 'ar' ? 'EN' : 'ع';
-    $('footNote').innerHTML = L.foot + '<a href="https://github.com/Mohammed171/rasd" target="_blank" rel="noopener">GitHub</a>.';
+    $('footNote').innerHTML = L.foot + '<a href="https://github.com/Mohammed171/ghirbal" target="_blank" rel="noopener">GitHub</a>.';
   }
 
   function boot() {

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Tests for the رصد collector: dates, classification, countries, links."""
+"""Tests for the غِرْبال collector: dates, classification, countries, links."""
 import os
 import sys
 import unittest
