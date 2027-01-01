@@ -1,14 +1,14 @@
 {
- "generatedAt": "2027-01-01T01:45:03.382955Z",
- "total": 2020,
+ "generatedAt": "2027-01-01T10:29:49.577195Z",
+ "total": 2048,
  "months": [
   {
    "month": "2027-01",
-   "count": 5
+   "count": 27
   },
   {
    "month": "2026-12",
-   "count": 1795
+   "count": 1801
   },
   {
    "month": "2026-11",
@@ -32,43 +32,43 @@
    "id": "climate",
    "ar": "المناخ",
    "en": "Climate",
-   "count": 679
+   "count": 691
   },
   {
    "id": "water",
    "ar": "المياه",
    "en": "Water",
-   "count": 458
+   "count": 464
   },
   {
    "id": "agriculture",
    "ar": "الزراعة والزراعة البيئية",
    "en": "Agriculture & agroecology",
-   "count": 740
+   "count": 743
   },
   {
    "id": "pollution",
    "ar": "التلوث",
    "en": "Pollution",
-   "count": 166
+   "count": 167
   },
   {
    "id": "biodiversity",
    "ar": "التنوع البيولوجي",
    "en": "Biodiversity",
-   "count": 227
+   "count": 235
   },
   {
    "id": "energy",
    "ar": "الطاقة",
    "en": "Energy",
-   "count": 235
+   "count": 239
   },
   {
    "id": "policy",
    "ar": "السياسات والقوانين",
    "en": "Policy & law",
-   "count": 283
+   "count": 288
   }
  ],
  "countries": [
@@ -76,19 +76,19 @@
    "code": "EG",
    "ar": "مصر",
    "en": "Egypt",
-   "count": 838
+   "count": 844
   },
   {
    "code": "NG",
    "ar": "نيجيريا",
    "en": "Nigeria",
-   "count": 175
+   "count": 177
   },
   {
    "code": "UG",
    "ar": "أوغندا",
    "en": "Uganda",
-   "count": 82
+   "count": 84
   },
   {
    "code": "GH",
@@ -100,19 +100,25 @@
    "code": "ET",
    "ar": "إثيوبيا",
    "en": "Ethiopia",
-   "count": 42
+   "count": 44
   },
   {
    "code": "ZM",
    "ar": "زامبيا",
    "en": "Zambia",
-   "count": 25
+   "count": 26
   },
   {
    "code": "ZA",
    "ar": "جنوب أفريقيا",
    "en": "South Africa",
    "count": 25
+  },
+  {
+   "code": "KE",
+   "ar": "كينيا",
+   "en": "Kenya",
+   "count": 22
   },
   {
    "code": "SD",
@@ -124,12 +130,6 @@
    "code": "TZ",
    "ar": "تنزانيا",
    "en": "Tanzania",
-   "count": 21
-  },
-  {
-   "code": "KE",
-   "ar": "كينيا",
-   "en": "Kenya",
    "count": 21
   },
   {
@@ -317,6 +317,12 @@
    "ar": "الرأس الأخضر",
    "en": "Cape Verde",
    "count": 1
+  },
+  {
+   "code": "KM",
+   "ar": "جزر القمر",
+   "en": "Comoros",
+   "count": 1
   }
  ],
  "regions": [
@@ -378,7 +384,7 @@
    "seen": 10,
    "kept": 0,
    "error": "",
-   "ms": 174
+   "ms": 199
   },
   {
    "id": "mada-masr-ar",
@@ -391,7 +397,7 @@
    "seen": 10,
    "kept": 0,
    "error": "",
-   "ms": 259
+   "ms": 325
   },
   {
    "id": "mada-masr-en",
@@ -404,7 +410,7 @@
    "seen": 10,
    "kept": 0,
    "error": "",
-   "ms": 180
+   "ms": 222
   },
   {
    "id": "daily-news-egypt",
@@ -417,7 +423,7 @@
    "seen": 10,
    "kept": 0,
    "error": "",
-   "ms": 427
+   "ms": 580
   },
   {
    "id": "egyptian-streets",
@@ -430,7 +436,7 @@
    "seen": 9,
    "kept": 0,
    "error": "",
-   "ms": 102
+   "ms": 75
   },
   {
    "id": "al-monitor",
@@ -441,9 +447,9 @@
    "desk": false,
    "status": "ok",
    "seen": 20,
-   "kept": 0,
+   "kept": 1,
    "error": "",
-   "ms": 101
+   "ms": 82
   },
   {
    "id": "allafrica-latest",
@@ -453,10 +459,10 @@
    "country": "",
    "desk": false,
    "status": "ok",
-   "seen": 32,
-   "kept": 1,
+   "seen": 31,
+   "kept": 2,
    "error": "",
-   "ms": 245
+   "ms": 278
   },
   {
    "id": "allafrica-environment",
@@ -469,7 +475,7 @@
    "seen": 30,
    "kept": 0,
    "error": "",
-   "ms": 2132
+   "ms": 205
   },
   {
    "id": "conversation-africa",
@@ -482,7 +488,7 @@
    "seen": 50,
    "kept": 0,
    "error": "",
-   "ms": 223
+   "ms": 174
   },
   {
    "id": "premium-times",
@@ -495,7 +501,7 @@
    "seen": 0,
    "kept": 0,
    "error": "ParseError: mismatched tag: line 37, column 2",
-   "ms": 173
+   "ms": 641
   },
   {
    "id": "punch",
@@ -508,7 +514,7 @@
    "seen": 30,
    "kept": 0,
    "error": "",
-   "ms": 522
+   "ms": 598
   },
   {
    "id": "vanguard",
@@ -521,7 +527,7 @@
    "seen": 20,
    "kept": 1,
    "error": "",
-   "ms": 126
+   "ms": 96
   },
   {
    "id": "environews-nigeria",
@@ -534,7 +540,7 @@
    "seen": 10,
    "kept": 0,
    "error": "",
-   "ms": 1987
+   "ms": 2149
   },
   {
    "id": "daily-trust",
@@ -545,9 +551,9 @@
    "desk": false,
    "status": "ok",
    "seen": 14,
-   "kept": 0,
+   "kept": 1,
    "error": "",
-   "ms": 114
+   "ms": 91
   },
   {
    "id": "businessday-ng",
@@ -560,7 +566,7 @@
    "seen": 5,
    "kept": 0,
    "error": "",
-   "ms": 763
+   "ms": 544
   },
   {
    "id": "myjoyonline",
@@ -573,7 +579,7 @@
    "seen": 50,
    "kept": 0,
    "error": "",
-   "ms": 387
+   "ms": 530
   },
   {
    "id": "esi-africa",
@@ -586,7 +592,7 @@
    "seen": 30,
    "kept": 0,
    "error": "",
-   "ms": 103
+   "ms": 226
   },
   {
    "id": "african-arguments",
@@ -599,7 +605,7 @@
    "seen": 10,
    "kept": 0,
    "error": "",
-   "ms": 167
+   "ms": 224
   },
   {
    "id": "african-business",
@@ -612,7 +618,7 @@
    "seen": 25,
    "kept": 0,
    "error": "",
-   "ms": 328
+   "ms": 314
   },
   {
    "id": "hespress-en",
@@ -623,9 +629,9 @@
    "desk": false,
    "status": "ok",
    "seen": 10,
-   "kept": 1,
+   "kept": 0,
    "error": "",
-   "ms": 89
+   "ms": 52
   },
   {
    "id": "radio-dabanga",
@@ -638,7 +644,7 @@
    "seen": 12,
    "kept": 0,
    "error": "",
-   "ms": 1404
+   "ms": 1132
   },
   {
    "id": "actualite-cd",
@@ -651,7 +657,7 @@
    "seen": 10,
    "kept": 0,
    "error": "",
-   "ms": 2534
+   "ms": 274
   },
   {
    "id": "nile-post",
@@ -661,10 +667,10 @@
    "country": "UG",
    "desk": false,
    "status": "ok",
-   "seen": 203,
-   "kept": 0,
+   "seen": 215,
+   "kept": 1,
    "error": "",
-   "ms": 446
+   "ms": 554
   },
   {
    "id": "lusaka-times",
@@ -675,9 +681,9 @@
    "desk": false,
    "status": "ok",
    "seen": 10,
-   "kept": 0,
+   "kept": 1,
    "error": "",
-   "ms": 201
+   "ms": 295
   },
   {
    "id": "nyasa-times",
@@ -690,7 +696,7 @@
    "seen": 10,
    "kept": 0,
    "error": "",
-   "ms": 280
+   "ms": 855
   },
   {
    "id": "africa-is-a-country",
@@ -703,7 +709,7 @@
    "seen": 20,
    "kept": 0,
    "error": "",
-   "ms": 104
+   "ms": 537
   },
   {
    "id": "carbon-brief",
@@ -714,9 +720,9 @@
    "desk": true,
    "status": "ok",
    "seen": 12,
-   "kept": 0,
+   "kept": 1,
    "error": "",
-   "ms": 197
+   "ms": 396
   },
   {
    "id": "inside-climate-news",
@@ -727,9 +733,9 @@
    "desk": true,
    "status": "ok",
    "seen": 10,
-   "kept": 0,
+   "kept": 1,
    "error": "",
-   "ms": 157
+   "ms": 166
   },
   {
    "id": "mongabay",
@@ -740,9 +746,9 @@
    "desk": true,
    "status": "ok",
    "seen": 32,
-   "kept": 2,
+   "kept": 5,
    "error": "",
-   "ms": 132
+   "ms": 213
   },
   {
    "id": "dialogue-earth",
@@ -755,7 +761,7 @@
    "seen": 10,
    "kept": 0,
    "error": "",
-   "ms": 213
+   "ms": 83
   },
   {
    "id": "grist",
@@ -768,7 +774,7 @@
    "seen": 20,
    "kept": 0,
    "error": "",
-   "ms": 125
+   "ms": 112
   },
   {
    "id": "guardian-environment",
@@ -779,9 +785,9 @@
    "desk": true,
    "status": "ok",
    "seen": 34,
-   "kept": 0,
+   "kept": 4,
    "error": "",
-   "ms": 103
+   "ms": 238
   },
   {
    "id": "bbc-science-environment",
@@ -792,9 +798,9 @@
    "desk": true,
    "status": "ok",
    "seen": 42,
-   "kept": 1,
+   "kept": 2,
    "error": "",
-   "ms": 262
+   "ms": 99
   },
   {
    "id": "un-news-climate",
@@ -807,7 +813,7 @@
    "seen": 30,
    "kept": 0,
    "error": "",
-   "ms": 89
+   "ms": 144
   },
   {
    "id": "ipcc",
@@ -820,7 +826,7 @@
    "seen": 10,
    "kept": 0,
    "error": "",
-   "ms": 1572
+   "ms": 1277
   },
   {
    "id": "copernicus-climate",
@@ -833,7 +839,7 @@
    "seen": 10,
    "kept": 0,
    "error": "",
-   "ms": 773
+   "ms": 1090
   },
   {
    "id": "via-campesina",
@@ -846,7 +852,7 @@
    "seen": 12,
    "kept": 0,
    "error": "",
-   "ms": 409
+   "ms": 828
   },
   {
    "id": "afsa",
@@ -859,7 +865,7 @@
    "seen": 10,
    "kept": 0,
    "error": "",
-   "ms": 1234
+   "ms": 252
   },
   {
    "id": "aljazeera-ar",
@@ -870,9 +876,9 @@
    "desk": false,
    "status": "ok",
    "seen": 25,
-   "kept": 1,
+   "kept": 0,
    "error": "",
-   "ms": 140
+   "ms": 127
   },
   {
    "id": "bbc-arabic",
@@ -885,7 +891,7 @@
    "seen": 23,
    "kept": 0,
    "error": "",
-   "ms": 82
+   "ms": 91
   },
   {
    "id": "gnews-ar-egypt-environment",
@@ -898,7 +904,7 @@
    "seen": 100,
    "kept": 2,
    "error": "",
-   "ms": 619
+   "ms": 659
   },
   {
    "id": "gnews-ar-climate",
@@ -911,7 +917,7 @@
    "seen": 100,
    "kept": 1,
    "error": "",
-   "ms": 575
+   "ms": 616
   },
   {
    "id": "gnews-ar-water",
@@ -924,7 +930,7 @@
    "seen": 100,
    "kept": 0,
    "error": "",
-   "ms": 725
+   "ms": 636
   },
   {
    "id": "gnews-ar-agriculture",
@@ -937,7 +943,7 @@
    "seen": 102,
    "kept": 1,
    "error": "",
-   "ms": 622
+   "ms": 806
   },
   {
    "id": "gnews-ar-africa",
@@ -950,7 +956,7 @@
    "seen": 100,
    "kept": 0,
    "error": "",
-   "ms": 555
+   "ms": 495
   },
   {
    "id": "gnews-en-egypt",
@@ -963,7 +969,7 @@
    "seen": 48,
    "kept": 1,
    "error": "",
-   "ms": 499
+   "ms": 432
   },
   {
    "id": "gnews-en-africa",
@@ -973,10 +979,10 @@
    "country": "",
    "desk": false,
    "status": "ok",
-   "seen": 54,
-   "kept": 0,
+   "seen": 53,
+   "kept": 3,
    "error": "",
-   "ms": 380
+   "ms": 418
   },
   {
    "id": "gnews-en-ahram",
@@ -989,11 +995,11 @@
    "seen": 100,
    "kept": 0,
    "error": "",
-   "ms": 402
+   "ms": 373
   }
  ],
  "collector": {
   "sources": 48,
-  "newItems": 12
+  "newItems": 28
  }
 }
